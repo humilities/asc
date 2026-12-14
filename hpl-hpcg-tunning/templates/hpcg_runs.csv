@@ -1,0 +1,1 @@
+run_id,date,platform,impl,mpi,binding,ranks,threads,npx,npy,npz,nx,ny,nz,req_sec,total_sec,mg_sec,spmv_sec,gflops,efficiency_pct,valid,official_1800s,swap_used,notes

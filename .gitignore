@@ -25,3 +25,11 @@ week1-results/
 *.o
 *.so
 *.exe
+
+# 本地下载、临时资料和服务器配置
+/tmp/
+/ASC-CPU/server.local.txt
+/ASC-CPU/*.tgz
+/ASC-CPU/*.tar
+/ASC-CPU/*.tar.gz
+/ASC-CPU/*.deb
